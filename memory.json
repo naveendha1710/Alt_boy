@@ -1,0 +1,29 @@
+{
+  "user_preferences": {
+    "default_volume": 50,
+    "favorite_apps": [],
+    "music_history": []
+  },
+  "session_history": [],
+  "sentry_mode_active": false,
+  "last_command": {
+    "text": "add new text file in desktop and open it",
+    "command": {
+      "tool": "multi",
+      "target": [
+        {
+          "tool": "create_file",
+          "target": {
+            "name": "new text file.txt",
+            "content": ""
+          }
+        },
+        {
+          "tool": "open_file",
+          "target": "desktop/new text file.txt"
+        }
+      ]
+    },
+    "success": false
+  }
+}
